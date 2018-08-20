@@ -1,7 +1,7 @@
 
 ![](http://www.ieqsgroup.com/wp-content/uploads/2018/04/ieqs-banner.jpg)
 
-Youngsters are well analyze the our carrier which courses are very useful in live and which courses are more get the knowledge that way to choose  the  course for Non Destructive courses.   So many courses are available in this NDT courses definitely youngsters are get the jobs.  Basically so many NDT training centre in this world, in IEQS is a one of the finest leading NDT Courses in Chennai.  They are surveying in this field more than 10 years so many NDT courses are available in our concern for example NDT courses (Level 1 and 2), ISO 9001-QMS( Internal Auditor certification) and also special courses, API courses.  In generally after complete the NDT courses are provided by so many benefits for all students in each life.
+Youngsters are well analyze the our carrier which courses are very useful in live and which courses are more get the knowledge that way to choose  the  course for Non Destructive courses.   So many courses are available in this NDT courses definitely youngsters are get the jobs.  Basically so many NDT training centre in this world, in IEQS is a one of the finest leading [NDT Courses in Chennai](http://www.ieqsgroup.com/). They are surveying in this field more than 10 years so many NDT courses are available in our concern for example NDT courses (Level 1 and 2), ISO 9001-QMS( Internal Auditor certification) and also special courses, API courses.  In generally after complete the NDT courses are provided by so many benefits for all students in each life.
  
 ISO 9001- QMS (INTERNAL AUDITOR CERTIFICATION)
 
